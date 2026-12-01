@@ -20,9 +20,10 @@ palette = 12=#67b5ed
 palette = 13=#d389e5
 palette = 14=#84dde0
 palette = 15=#e5eff5
-background-opacity = 0.95
-background-blur = 20
+background-opacity = 0.8
+background-blur = 10
 
+font-codepoint-map = U+2660-U+2667=Menlo
 font-family = Atkinson Hyperlegible Mono
 font-size = 12
 macos-option-as-alt = right
